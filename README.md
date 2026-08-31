@@ -1,6 +1,6 @@
 # CSC 179 - Introduction to Python
 
-## Question 1
+## 
 
 | Number of Languages | Type of Language |
 |---|---|
