@@ -16,3 +16,5 @@ python much more efficient in term of development and efficiency.
 Thinks of python as manager and CC++ as factory worker.The manager 
 doesn't build things by hand and order premade. The worker build everything
 from scratch and will take longer. The python manager eventually finish faster.
+
+
