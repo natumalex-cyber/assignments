@@ -1,4 +1,4 @@
-# CSC 179 - Introduction to Python
+# CSC 179 -Introduction to Python
 
 ## Labs
 -Week 1- Inteoduction to Python 
